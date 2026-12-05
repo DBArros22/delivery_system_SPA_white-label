@@ -1,1 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delivery Express — Cardápio Digital</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#/cardapio" class="brand" id="brand-link">
+        <span class="brand-badge" id="store-badge">🍔</span>
+        <div>
+          <strong id="store-name">Carregando...</strong>
+          <small id="store-meta">Aberto • Entrega & Retirada</small>
+        </div>
+      </a>
 
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#/cardapio" class="nav-btn" data-route="/cardapio">Cardápio</a>
+        <a href="#/acompanhar" class="nav-btn" data-route="/acompanhar">
+          Retirada <span class="pill" id="ready-pill" hidden>Pronto!</span>
+        </a>
+        <a href="#/carrinho" class="nav-btn cart-btn" data-route="/carrinho">
+          Pedido <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <main id="app" class="container main-content"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span id="footer-store-info"></span>
+      <span class="footer-note">Sistema Web Gratuito • Sem login • Envio direto via WhatsApp</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
